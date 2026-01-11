@@ -1,0 +1,11 @@
+replicaCount: 2
+
+image:
+  repository: 769653048930.dkr.ecr.us-east-1.amazonaws.com/ha-backend-app
+  tag: "latest"
+  pullPolicy: Always
+
+service:
+  type: LoadBalancer
+  port: 80
+  targetPort: 3000
